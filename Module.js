@@ -7,3 +7,4 @@ const sayHi = (name) => {
 sayHi("Harish")
 sayHi(kalva)
 sayHi(karthik)
+sayHi("Varshith")
