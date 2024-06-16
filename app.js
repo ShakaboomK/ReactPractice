@@ -1,4 +1,5 @@
 const names = require('./Names')
+const sayHi = require('./Utils')
 const amount = 12
 
 
@@ -19,4 +20,6 @@ console.log("This is a new console log")
 //     console.log("This text appears after every 2 seconds")
 
 // }, 2000)
-console.log(names);
+// console.log(names);
+sayHi.sayHi(names.kalva)
+sayHi(names.karthik)
