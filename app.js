@@ -21,5 +21,5 @@ console.log("This is a new console log")
 
 // }, 2000)
 // console.log(names);
-sayHi.sayHi(names.kalva)
+// sayHi.sayHi(names.kalva)
 sayHi(names.karthik)
