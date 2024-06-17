@@ -1,5 +1,6 @@
 const names = require('./Names')
 const sayHi = require('./Utils')
+require('./mindBlowin')
 const amount = 12
 
 
