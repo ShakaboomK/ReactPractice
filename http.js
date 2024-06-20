@@ -14,6 +14,7 @@ const server = http.createServer((req, res) => {
         res.end(
             `<h1>Oppsideasy</h1>
         <p>You just Don't know the end Point, Happy Journey!</p>
+        <a href="/">Back to Home</a>
         `
         )
     }
