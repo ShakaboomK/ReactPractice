@@ -4,13 +4,13 @@ const util = require('util')
 const readFilePromise = util.promisify(readFile)
 const writeFilePromise = util.promisify(writeFile)
 
-async function start() {
+async function start(path) {
     try {
-        const first = await readFilePromise('./content/first.txt', 'utf8')
-        const second = await readFilePromise('./content/second.txt', 'utf8')
+        const first = await readFilePromise(path, 'utf8')
+        const second = await readFilePromise(path, 'utf8')
 
         await writeFilePromise(
-            './context/result-mind-boo.txt',
+            './Content/result-mind-boo.txt',
             `THIS IS AWESOME : ${first} ${second}`,
         )
         log(first, second)
@@ -19,3 +19,5 @@ async function start() {
         log(error)
     }
 }
+
+start('./Content/first.txt')
