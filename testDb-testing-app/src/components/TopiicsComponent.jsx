@@ -20,6 +20,7 @@ const DataFetcher = (props) => {
         } catch (err) {
             setError(err.message);
         } finally {
+
             setIsLoading(false);
         }
 
